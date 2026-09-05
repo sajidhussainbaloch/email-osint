@@ -1,0 +1,16 @@
+{
+  "name": "email-osint",
+  "version": "1.0.0",
+  "description": "Email OSINT - Find location and social media from email",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dns2": "^2.1.0",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
